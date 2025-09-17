@@ -1,1 +1,7 @@
 sp.json
+<<<<<<< HEAD
+=======
+*.tfstate
+*.tfstate.backup
+.terraform/.env
+>>>>>>> 0ec8748 (Remove Azure secret and ignore .env file)
